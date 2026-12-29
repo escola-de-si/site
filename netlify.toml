@@ -1,10 +1,4 @@
-# o site é a pasta site/, sem build.
+# site 2027: versão estática, com o código-fonte público no arquivo ZIP.
 [build]
-  publish = "site"
-
-# enquanto não existir site/index.html, o endereço principal leva pra sessão de foco.
-# quando a página inicial entrar, esta regra para de valer sozinha (o arquivo vence a regra).
-[[redirects]]
-  from = "/"
-  to = "/foco/"
-  status = 302
+  command = "mkdir -p site2027 && unzip -oq escola-de-si-2027.zip -d site2027"
+  publish = "site2027"
